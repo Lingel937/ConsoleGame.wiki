@@ -11,7 +11,11 @@ This function initializes all Location-functions in ['Locations'](https://github
 
 
 ### createCharacter()
-
+The createCharacter function starts by asking the user for his name, and saves it in a temporary string. Afterwards the user is asked what class his character is supposed to be. He can choose between the following by entering the number:
+1.  Elve
+2.  Human
+3.  Wizard
+4.  Dwarf
 
 ### createAllEnemies()
 

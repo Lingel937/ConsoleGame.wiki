@@ -14,3 +14,6 @@ This function initializes all Location-functions in ['Locations'](https://github
 
 
 ### createAllEnemies()
+
+
+## Game.run()

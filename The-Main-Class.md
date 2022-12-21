@@ -1,4 +1,8 @@
 # The MAIN class
 
-the main class is not really important
+the main class is not really important it just runs 3 basic funktions:
+
+[Game.initialize()](https://github.com/Lingel937/ConsoleGame/wiki/The-GAME-Class#initialize)
+[Game.run()](https://github.com/Lingel937/ConsoleGame/wiki/The-GAME-Class#gamerun)
+[Game.end()](https://github.com/Lingel937/ConsoleGame/wiki/The-GAME-Class#gameend)
 

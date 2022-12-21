@@ -17,6 +17,8 @@ The createCharacter function starts by asking the user for his name, and saves i
 3.  Wizard
 4.  Dwarf
 
+Based on what the user chose, a new [PlayerCharacter](https://github.com/Lingel937/ConsoleGame/wiki/The-PlayerCharakter) with the already entered name and attributes matching to its class will be created.
+
 ### createAllEnemies()
 
 

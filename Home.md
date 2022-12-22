@@ -1,6 +1,6 @@
 Welcome to the ConsoleGame wiki!
 
-This is the Project of @Maulie5 (Jamal Sabel) and Lingel937(Valentin Lingelbach)
+This is the Project of @Maulie5 (Jamal Sabel) and Lingel937(Valentin Lingelbach) (and Lo118)
 
 This Wiki is made to show how the game is designed, what every class and funktion does(or at least describe it a bit)
 

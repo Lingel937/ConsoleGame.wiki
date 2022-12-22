@@ -20,7 +20,7 @@ The createCharacter function starts by asking the user for his name, and saves i
 Based on what the user chose, a new [PlayerCharacter](https://github.com/Lingel937/ConsoleGame/wiki/The-PlayerCharakter) with the already entered name and attributes matching to its class will be created.
 
 ### createAllEnemies()
-
+This function initializes all Location-functions in ['Enemies'](https://github.com/Lingel937/ConsoleGame/wiki/The-Enemy-Package#The-Enemies-Class) 
 
 ## **run()**
 

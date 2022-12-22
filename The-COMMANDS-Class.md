@@ -16,4 +16,7 @@ The 'Commands' class contains all commands you can access through the Terminal
 
 ### the hunt() command
 
-To understand the hunt command you have to have a deeper understanding 
+To understand the hunt command you have to have a deeper understanding of how enemies items and locations are linked. Please read that first, else you might get confused.
+
+
+### The travel() command

@@ -9,6 +9,11 @@ The 'Commands' class contains all commands you can access through the Terminal
 |health|prints out your health|@Lingel937|yes|
 |heal|heals you if you have a live potion|@Lingel937|no|
 |profile|shows everything saved in your Player Charakter|@Lingel937|halfway|
-|levelUp|gives you one level plus. This will be removed if game is done|@Lingel937|Only for testing purposes|
+|levelUp|Gives you one level plus. This will be removed if game is done|@Lingel937|Only for testing purposes|
 |travel|See explanation below|@Lingel937|Yes|
 |showInventory||@maulie5||
+
+
+### the hunt() command
+
+To understand the hunt command you have to have a deeper understanding 

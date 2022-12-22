@@ -20,3 +20,5 @@ To understand the hunt command you have to have a deeper understanding of how en
 
 
 ### The travel() command
+
+Based on your current level, the player can choose between different Location he wants to travel to. Every new level a new location gets unlocked.

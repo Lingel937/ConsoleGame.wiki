@@ -2,27 +2,13 @@
 
 The 'Commands' class contains all commands you can access through the Terminal
 
-|Feature |Implemented?|Person|
-|---|---|---|
-|customizable name|Yes|LingLong|
-|customizable class|Yes|LingLong|
-|working inventory|No|maulie5|
-|travelling system|No||
-||No||
-
-
-## hunt()
-
-## help()
-
-## health()
-
-## heal()
-
-## profile()
-
-## levelUp()
-
-## travel()
-
-## showInventory()
+|Command |Explanation|Coded by|Finished|
+|---|---|---|---|
+|hunt|see explaination below|@Lingel937|no|
+|help|lists all commands|@maulie5 & Lingel937|yes|
+|health|prints out your health|@Lingel937|yes|
+|heal|heals you if you have a live potion|@Lingel937|no|
+|profile|shows everything saved in your Player Charakter|@Lingel937|halfway|
+|levelUp|gives you one level plus. This will be removed if game is done|@Lingel937|Only for testing purposes|
+|travel|See explanation below|@Lingel937|Yes|
+|showInventory||@maulie5||

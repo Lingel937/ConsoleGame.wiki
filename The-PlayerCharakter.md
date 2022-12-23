@@ -8,8 +8,8 @@ The object s_oPlayerCharakter is generated in the initialization in the 'Game' c
 
 # The variables
 
-|Name|type|security|Purpose|
-|---|---|---|---|
-|Name|String|private|Stores the name (That was typed in at the beginning of the game)|
-|maxHealth|integer|private|saves the maximum to what the charakter can be healed.|
+|Name|type|security|Purpose|has getter?|has setter?|
+|---|---|---|---|---|---|
+|Name|String|private|Stores the name (That was typed in at the beginning of the game)|||
+|maxHealth|integer|private|saves the maximum to what the charakter can be healed.|||
 

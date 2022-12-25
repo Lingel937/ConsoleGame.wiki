@@ -2,7 +2,7 @@
 
 The PlayerCharakter is a class from the Character package, but since he has major differences from enemies, he is listed on his own.
 
-The object s_oPlayerCharakter is generated in the initialization in the 'Game' class, therefor it is refered to as Game.s_oPlayerCharakter. In this whole wiki I will just write PlayerCharakter or short PC. With PlayerCharakter I mean the object, if its not declared to be different.
+The object s_oPlayerCharakter is generated in the initialization in the 'Game' class, therefore it is refered to as Game.s_oPlayerCharakter. In this whole wiki I will just write PlayerCharakter or short PC. With PlayerCharakter I mean the object, if its not declared to be different.
 
 
 

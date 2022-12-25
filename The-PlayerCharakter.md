@@ -15,4 +15,10 @@ The object s_oPlayerCharakter is generated in the initialization in the 'Game' c
 |level|integer|private|saves the current level of the PC|||
 |type|String|private|eather Dwarf, Human, Elve or Wizard.|||
 |health|integer|private|saves the current health of the PC|||
+|inventory_Object|Inventory|public||no|no|
+|inventorySize|integer|private|stores the size of the inventory|||
+|expiriencePoints|integer|private|stores the current xp of a user relative to his level.|||
+|currentLocation|Location|private|saves the Location the user is currently in.|yes|yes|
+|itemObjectArray_Inventory|ArrayList<Item>|public||no|no|
+
 

@@ -11,7 +11,7 @@ The 'Commands' class contains all commands you can access through the Terminal
 |profile|shows everything saved in your Player Charakter|@Lingel937|halfway|
 |levelUp|Gives you one level plus. This will be removed if game is done|@Lingel937|Only for testing purposes|
 |travel|See explanation below|@Lingel937|Yes|
-|showInventory||@maulie5||
+|showInventory||@maulie5|Yes|
 
 
 ### the hunt() command
